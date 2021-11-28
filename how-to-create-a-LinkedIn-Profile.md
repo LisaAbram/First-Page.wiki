@@ -1,8 +1,13 @@
 ## Concept
 ### Summary
-Here you will find more information and steps to create your LinkedIn profile.
-
+Here you will find a quick guide for the Affinity Designer software. 
+2 concepts, 3 tasks, and 1 reference topic used
 ### Detailed Overview
-_In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
+This guide will allow you to know more about its workspace, useful shortcuts and how getting started with some major features (shapes, masks and managing files).  
 ### Example
-_In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
+For example the workspace is divided into several areas:
+• Menu Bar
+• Personas and Basic Functions
+• Tool Options Bar
+• Tools
+• Panels
